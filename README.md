@@ -1,6 +1,6 @@
-# Fact-Checking and Success in Systems of Inquiry: Technical Appendix
+# Fact-Checking for Epistemic Success in Systems of Inquiry: Technical Appendix
 
-Technical appendix to the PhD thesis *Fact-Checking and Success in Systems of Inquiry: a Simulation-based approach* (Federica Imbriale, NU London).
+Technical appendix to the PhD thesis *Fact-Checking for Epistemic Success in Systems of Inquiry: a Simulation-based approach* (Federica Imbriale, NU London).
 
 ## Contents
 
