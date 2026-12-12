@@ -1,6 +1,6 @@
 # Technical Appendix
 
-1. Model
+## 1. Model
   The simulations implement a network epistemology model in the tradition of Bala and Goyal (1998) and Zollman (2007), using the PolyGraphs framework.
 
 **The problem.** Agents choose between two actions. Action A has a known success probability of 0.5. Action B is in fact slightly better: its success probability is 0.5 + ε, with ε = 0.001. Agents do not know this. Each agent *i* holds a credence *bᵢ* ∈ [0, 1] in the hypothesis that B is the better action (success probability 0.5 + ε) rather than the worse one (0.5 − ε).
