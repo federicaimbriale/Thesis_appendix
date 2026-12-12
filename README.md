@@ -1,6 +1,6 @@
-# Fact-Checking and Success in Inquiry: Technical Appendix
+# Fact-Checking and Success in Systems of Inquiry: Technical Appendix
 
-Technical appendix to the PhD thesis *Simulating Fact-Checking for Success in Inquiry: a Systems-Oriented Approach* (Federica Imbriale, NU London).
+Technical appendix to the PhD thesis *Fact-Checking and Success in Systems of Inquiry: a Simulation-based approach* (Federica Imbriale, NU London).
 
 ## Contents
 
