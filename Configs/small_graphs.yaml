@@ -1,1 +1,32 @@
+description: 
+network_size: [16, 24, 32]
+conditions:
+  - {op: BalaGoyalOp, reliability: 1.0, role: pristine_benchmark}
+  - {op: UnreliableNetworkIdealOp, reliability: 0.75, role: ideal_benchmark}
+  - {op: UnreliableNetworkBasicGullibleBinomialOp, reliability: 0.75}
+  - {op: UnreliableNetworkBasicGullibleNegativeEpsOp, reliability: 0.75}
+  - {op: FactCheckersModGulBinOp, reliability: 0.75}
+  - {op: FactCheckersModGulNegEpsOp, reliability: 0.75}
 
+network_families:
+  barabasialbert:
+    attachments: [8, 12, 16]
+  random:
+    probability: []
+    tries: 100
+  wattsstrogatz:
+    knn: []
+    probability: 0.25
+    tries: 100
+simulation:
+  steps: 100000
+  repeats: 100
+analysis_subset:
+  reliability: 0.75
+  operations:
+    - UnreliableNetworkBasicGullibleBinomialOp
+    - UnreliableNetworkModifiedAlignedBinomialOp
+    - UnreliableNetworkBasicGullibleNegativeEpsOp
+    - UnreliableNetworkModifiedAlignedNegativeEpsOp
+  expected_accuracy_runs: 12665
+  expected_efficiency_runs: 9132
