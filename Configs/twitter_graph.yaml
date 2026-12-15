@@ -1,1 +1,15 @@
+description: 
+network_size: 244* nodes
+network_kind: Twitter_3
+conditions:
+  - {op: BalaGoyalOp, reliability: 1.0, role: pristine_benchmark}
+  - {op: UnreliableNetworkIdealOp, reliability: 0.75, role: ideal_benchmark}
+  - {op: UnreliableNetworkBasicGullibleBinomialOp, reliability: 0.75}
+  - {op: UnreliableNetworkBasicGullibleNegativeEpsOp, reliability: 0.75}
+  - {op: FactCheckersModGulBinOp, reliability: 0.75}
+  - {op: FactCheckersModGulNegEpsOp, reliability: 0.75}
+
+simulation:
+  steps: 10000
+  
 
