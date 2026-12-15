@@ -23,10 +23,4 @@ simulation:
   repeats: 100
 analysis_subset:
   reliability: 0.75
-  operations:
-    - UnreliableNetworkBasicGullibleBinomialOp
-    - UnreliableNetworkModifiedAlignedBinomialOp
-    - UnreliableNetworkBasicGullibleNegativeEpsOp
-    - UnreliableNetworkModifiedAlignedNegativeEpsOp
-  expected_accuracy_runs: 12665
-  expected_efficiency_runs: 9132
+
